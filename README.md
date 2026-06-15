@@ -21,7 +21,6 @@
   </a>
 </p>
 
----
 
 ## About My Work
 
@@ -54,7 +53,6 @@ Maps + analytics       AI-assisted tools      Deployment habits
   </tr>
 </table>
 
----
 
 ## Tech I Use
 
@@ -70,7 +68,6 @@ Maps + analytics       AI-assisted tools      Deployment habits
   <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,postman,vercel,netlify" alt="Tools" />
 </p>
 
----
 
 ## Featured Builds
 
@@ -98,7 +95,6 @@ Full-stack ecommerce platform for a premium audio store, expanded from a Fronten
 - Checkout flow with order summaries, saved customer details, and coupon validation.
 - Customer profile area with account details, order history, saved addresses, and wishlist.
 
----
 
 ### TrackHire
 
@@ -125,7 +121,6 @@ AI-powered internship and job application tracker for students managing applicat
 - Match score with strengths, missing skills, and tailoring suggestions.
 - Analytics for application volume, pipeline distribution, interview rate, and offer rate.
 
----
 
 ### ShorLahore
 
@@ -152,7 +147,6 @@ Crowdsourced noise pollution mapping and analytics platform for Lahore, focused 
 - Backend integration tests and GitHub Actions CI.
 - API validation with Zod and a structured full-stack architecture.
 
----
 
 ## Skill Map
 
@@ -203,7 +197,6 @@ Crowdsourced noise pollution mapping and analytics platform for Lahore, focused 
   <strong>Strongest zone:</strong> polished interface + real backend + useful workflow + deployable project
 </p>
 
----
 
 ## GitHub Motion
 
@@ -220,7 +213,6 @@ Crowdsourced noise pollution mapping and analytics platform for Lahore, focused 
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Haseeb-Akram928&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
 </p>
 
----
 
 ## Current Focus
 
